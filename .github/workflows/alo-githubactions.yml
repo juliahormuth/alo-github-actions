@@ -2,7 +2,7 @@ name: Exemplo de um Workflow
 
 ## Ativado atráves de eventos
 on: 
-  workflow-dispatch: 
+  workflow_dispatch: 
 
 jobs: 
   acao_inicial_job:
