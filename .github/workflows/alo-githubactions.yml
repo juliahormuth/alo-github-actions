@@ -1,0 +1,14 @@
+name: Exemplo de um Workflow
+
+## Ativado atráves de eventos
+on: 
+  workflow-dispatch: 
+
+jobs: 
+  acao_inicial_job:
+    runs-on: ubuntu-latest
+    steps: 
+      - name: Imprime OLA
+        run: echo "OLÁ"
+      - name: Escrever Tchau  
+        run: echo "TCHAU"
